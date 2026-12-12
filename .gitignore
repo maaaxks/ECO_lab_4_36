@@ -1,0 +1,8 @@
+/Eco.Framework/
+/.agents/
+/.codex/
+/.aws/
+*.o
+*.d
+*.elf
+*.map
