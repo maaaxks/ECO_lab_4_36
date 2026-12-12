@@ -1,0 +1,36 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "C_Cpp.default.configurationProvider": "ms-vscode.makefile-tools",
+    "C_Cpp.default.cStandard": "c89",
+    "C_Cpp.default.includePath": [
+      "${workspaceFolder}/Eco.TaskScheduler1MUF/HeaderFiles",
+      "${workspaceFolder}/Eco.TaskScheduler1MUF/SharedFiles",
+      "${workspaceFolder}/MySimpleEcoOS/UnitTestFiles",
+      "${workspaceFolder}/Eco.Framework/*/SharedFiles"
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Собрать образ для Raspberry Pi 3B",
+        "type": "shell",
+        "command": "make",
+        "args": [],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder}"
+        }
+      }
+    ]
+  }
+}
